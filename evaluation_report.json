@@ -1,0 +1,13 @@
+{
+    "project": "QueryCraft AI",
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "fine_tuning": "LoRA",
+    "training_examples": 450,
+    "evaluation_examples": 50,
+    "epochs": 3,
+    "training_loss": 0.69125,
+    "validation_loss": 0.72195,
+    "comparison_tests": 3,
+    "correct_finetuned_outputs": 3,
+    "evaluation_note": "All three manually inspected fine-tuned outputs produced valid SQL queries. Both models answered the three comparison prompts correctly."
+}

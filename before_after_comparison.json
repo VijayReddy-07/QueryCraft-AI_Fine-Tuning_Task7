@@ -1,0 +1,17 @@
+[
+    {
+        "question": "Find the top 3 highest-paid employees.",
+        "base_model_output": "To find the top 3 highest-paid employees from the `employees` table, you can use the following SQL query:\n\n```sql\nSELECT employee_id, employee_name, department, salary\nFROM employees\nORDER BY salary DESC\nLIMIT 3;\n```\n\nThis query selects the columns `employee_id`, `employee_name`, `department`, and `salary` from the `employees` table. It then orders the results in descending order based on the `salary` column (so that the highest salaries appear first) and limits the output to only the top 3 rows.",
+        "finetuned_model_output": "SELECT employee_name, salary FROM employees ORDER BY salary DESC LIMIT 3;"
+    },
+    {
+        "question": "Count the number of customers in each city.",
+        "base_model_output": "To count the number of customers in each city, you can use the `GROUP BY` clause along with the `COUNT()` function in SQL. Here is the correct SQL query to achieve this:\n\n```sql\nSELECT city, COUNT(customer_id) AS num_customers\nFROM customers\nGROUP BY city;\n```\n\nThis query will return a result set where each row represents a unique city and the corresponding number of customers living in that city.",
+        "finetuned_model_output": "SELECT city, COUNT(*) FROM customers GROUP BY city;"
+    },
+    {
+        "question": "Calculate the total revenue from all orders.",
+        "base_model_output": "To calculate the total revenue from all orders in the `orders` table, you can use the following SQL query:\n\n```sql\nSELECT SUM(total_amount) AS total_revenue\nFROM orders;\n```\n\nThis query uses the `SUM()` function to add up all the values in the `total_amount` column of the `orders` table and assigns it an alias `total_revenue`. The result will be the total revenue from all orders.",
+        "finetuned_model_output": "SELECT SUM(total_amount) AS total_revenue FROM orders;"
+    }
+]
